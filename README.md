@@ -40,3 +40,8 @@ npm run inspector
 
 The Inspector will provide a URL to access debugging tools in your browser.
 
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/fireproof-storage-mcp-database-server).
+
